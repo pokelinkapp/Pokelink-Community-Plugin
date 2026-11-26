@@ -14,6 +14,6 @@ cd ../..
 
 protoc --proto_path="$SCRIPT_DIR/external/pokelink-protobufs/" --python_out="$SCRIPT_DIR/generators/python/pokelink/proto" --mypy_out="$SCRIPT_DIR/generators/python/pokelink/proto" $SCRIPT_DIR/external/pokelink-protobufs/*.proto
 
-echo "Generating 0.7.1"
+echo "Generating 1.0"
 
-protoc --proto_path="$SCRIPT_DIR/external/pokelink-protobufs/0.7.1/" --python_out="$SCRIPT_DIR/generators/python/pokelink/proto/v0_7_1" --mypy_out="$SCRIPT_DIR/generators/python/pokelink/proto/v0_7_1" $SCRIPT_DIR/external/pokelink-protobufs/0.7.1/*.proto
+protoc --proto_path="$SCRIPT_DIR/external/pokelink-protobufs/1.0/" --python_out="$SCRIPT_DIR/generators/python/pokelink/proto/v1_0" --mypy_out="$SCRIPT_DIR/generators/python/pokelink/proto/v1_0" $SCRIPT_DIR/external/pokelink-protobufs/1.0/*.proto
